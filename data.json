@@ -1,0 +1,11 @@
+{
+    "cryptos": [
+      { "name": "Bitcoin", "symbol": "BTC", "rate": 65000 },
+      { "name": "Ethereum", "symbol": "ETH", "rate": 3500 },
+      { "name": "Solana", "symbol": "SOL", "rate": 120 },
+      { "name": "USD", "symbol": "USD", "rate": 1 },
+      { "name": "USDC", "symbol": "USDC", "rate": 1 },
+      { "name": "Peso Argentino", "symbol": "ARS", "rate": 0.0012 }
+    ]
+  }
+  
